@@ -1,26 +1,21 @@
 
 # AI Learning Lab
 
-**Category:** Education Technology  
-**Status:** In Development
+**A Practical Self-Learning Platform for AI Engineering**
 
-## Overview
+AI Learning Lab is a self-learning platform designed to help learners develop the technical foundations needed to work with artificial intelligence.
 
-AI Learning Lab is a self-learning platform designed to help people develop practical foundations in artificial intelligence engineering.
-
-It takes learners through a structured journey, starting with Python programming and progressing towards building AI-powered applications and automated workflows.
+The platform follows a structured learning path that connects programming fundamentals to the systems used to build AI-powered applications.
 
 ## The Problem
 
-Many people want to become AI engineers but struggle to understand the concepts and relationships behind the tools they use.
+Learning artificial intelligence can feel overwhelming when learners encounter models, tools and frameworks before understanding the underlying concepts.
 
-Learning individual tools without understanding programming, data, models, inference and APIs can make it difficult to build meaningful AI applications.
+AI Learning Lab is designed to make the learning process more structured, practical and easier to follow.
 
 ## The Solution
 
-AI Learning Lab provides a structured learning experience that connects fundamental concepts to practical implementation.
-
-## Learning Path
+The platform organises learning into connected stages:
 
 1. Python Fundamentals
 2. Data Manipulation
@@ -28,27 +23,46 @@ AI Learning Lab provides a structured learning experience that connects fundamen
 4. AI Models
 5. AI-Powered Automation
 
-## Key Features
+Each stage builds on the knowledge developed in the previous one.
 
-- Structured learning paths.
-- Interactive lessons and exercises.
-- Practical programming activities.
+## Learning Experience
+
+The intended learning experience combines explanations, practical exercises and interactive activities.
+
+Planned capabilities include:
+
+- Interactive lessons.
+- Programming exercises.
 - Learning games and puzzles.
 - Immediate exercise feedback.
-- AI-assisted learning recommendations.
-- Recommendations for additional learning materials.
-- Practical projects that reinforce concepts.
+- Identification of areas where learners need more practice.
+- Recommendations for additional learning resources.
+- Relevant YouTube and open-source learning materials.
 
-## AI Integration
+## AI-Assisted Learning
 
-The platform is designed to use AI as a learning assistant.
+AI is intended to support learners by analysing their exercise results, identifying knowledge gaps and recommending suitable learning materials.
 
-It will help learners understand mistakes, identify knowledge gaps and discover relevant learning resources.
+The objective is not simply to provide answers, but to help learners understand concepts and develop the ability to build systems themselves.
 
 ## Technology
 
-The platform is being developed around a Python-based backend and a modern web frontend.
+The project direction includes:
+
+- Python
+- JavaScript
+- HTML
+- CSS
+- Web-based Python execution
+- Backend and API development
+- AI model integration
 
 ## Development Status
 
-The platform is under active development, with its learning experience and core application being developed in stages.
+AI Learning Lab is in development. Its curriculum, product structure and parts of the application have been established, while the learning experience and supporting features continue to be built.
+
+## Project Links
+
+GitHub repository:
+
+https://github.com/realjeffvictor/AI-Learning-Lab

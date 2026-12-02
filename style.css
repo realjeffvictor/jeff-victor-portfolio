@@ -17,6 +17,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
@@ -86,14 +87,14 @@ a:focus-visible {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 23px;
     list-style: none;
 }
 
 .nav-links a,
 .nav-cta {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
     transition: color 0.3s ease;
 }
 
@@ -173,17 +174,18 @@ a:focus-visible {
     height: 8px;
     border-radius: 50%;
     background: var(--accent);
+    flex-shrink: 0;
 }
 
 .hero h1 {
-    max-width: 850px;
+    max-width: 900px;
     font-size: clamp(48px, 7.5vw, 88px);
     line-height: 1.08;
     letter-spacing: -5px;
 }
 
 .hero-description {
-    max-width: 570px;
+    max-width: 600px;
     margin-top: 28px;
     color: var(--muted);
     font-size: 16px;
@@ -254,6 +256,13 @@ a:focus-visible {
     letter-spacing: -2.5px;
 }
 
+.section-description {
+    max-width: 420px;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 18px;
+}
+
 /* ABOUT */
 
 .about {
@@ -311,11 +320,6 @@ a:focus-visible {
 
 .skills {
     background: var(--background);
-}
-
-.skills .section-description {
-    max-width: 480px;
-    margin-top: 18px;
 }
 
 .skills-grid {
@@ -377,10 +381,9 @@ a:focus-visible {
     gap: 40px;
 }
 
-.section-description {
+.projects-heading .section-description {
     max-width: 330px;
-    color: var(--muted);
-    font-size: 13px;
+    margin-top: 0;
     margin-bottom: 5px;
 }
 
@@ -420,6 +423,10 @@ a:focus-visible {
 
 .visual-three {
     background: linear-gradient(135deg, #302c45, #171521);
+}
+
+.visual-four {
+    background: linear-gradient(135deg, #263b48, #151d25);
 }
 
 .project-index {
@@ -476,10 +483,102 @@ a:focus-visible {
     margin-left: 7px;
 }
 
+/* EXPERIENCE */
+
+.experience {
+    background: var(--surface);
+}
+
+.experience-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.experience-label {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 1.7px;
+    margin-bottom: 30px;
+}
+
+.experience-item {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 25px;
+    padding: 0 0 35px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid var(--border);
+}
+
+.experience-date {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding-top: 5px;
+}
+
+.experience-content h3,
+.education-item h3,
+.recognition h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 7px;
+}
+
+.experience-type {
+    color: var(--accent);
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+.experience-content ul {
+    padding-left: 18px;
+}
+
+.experience-content li {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.education-item {
+    padding: 0 0 25px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.education-year {
+    display: block;
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+}
+
+.education-item h3,
+.recognition h3 {
+    font-size: 16px;
+}
+
+.education-item p,
+.recognition p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.recognition {
+    padding: 22px;
+    background: rgba(199, 243, 106, 0.05);
+    border: 1px solid rgba(199, 243, 106, 0.2);
+}
+
 /* CONTACT */
 
 .contact {
-    background: var(--surface);
+    background: var(--background);
     text-align: center;
 }
 
@@ -538,6 +637,30 @@ a:focus-visible {
         gap: 45px;
     }
 
+    .experience-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .education-column {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .education-column .experience-label {
+        grid-column: 1 / -1;
+        margin-bottom: 5px;
+    }
+
+    .education-item {
+        margin-bottom: 0;
+    }
+
+    .recognition {
+        align-self: start;
+    }
+
     .hero {
         min-height: 620px;
     }
@@ -579,7 +702,7 @@ a:focus-visible {
 
     .nav-links li a {
         display: block;
-        padding: 14px 0;
+        padding: 12px 0;
         border-bottom: 1px solid var(--border);
     }
 
@@ -592,8 +715,13 @@ a:focus-visible {
         display: block;
     }
 
-    .section-description {
+    .projects-heading .section-description {
         margin-top: 20px;
+    }
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
     }
 }
 
@@ -651,6 +779,14 @@ a:focus-visible {
 
     .project-meta {
         flex-wrap: wrap;
+    }
+
+    .education-column {
+        grid-template-columns: 1fr;
+    }
+
+    .education-column .experience-label {
+        grid-column: auto;
     }
 
     .contact h2 {

@@ -1,63 +1,72 @@
 
 # ScriptIt
 
-**Category:** Creative Technology / Screenwriting  
-**Status:** In Development
+**AI-Assisted Screenwriting and Film Pre-Production**
 
-## Overview
+ScriptIt is an AI-assisted screenwriting and pre-production platform designed to help writers develop story ideas into structured, production-ready materials.
 
-ScriptIt is an AI-assisted screenwriting and pre-production platform designed to take writers from an initial story idea to a production-ready package.
-
-It combines story development, screenplay formatting, shot-list creation and storyboarding in one creative environment.
+The platform combines creative writing tools with AI assistance while keeping the writer in control of the creative decisions.
 
 ## The Problem
 
-Developing a film idea into a production-ready screenplay involves several demanding stages.
+Developing a film project involves more than writing a story.
 
-Writers may need separate tools for story development, script formatting, visual planning and production preparation.
+Writers may need to organise ideas, develop characters, format screenplays, plan shots and prepare visual references before production can begin.
 
-African writers may also have ideas they want to produce in local languages but feel less confident writing those scripts themselves.
+These processes can be demanding when handled across disconnected tools.
 
 ## The Solution
 
-ScriptIt provides a structured creative workflow that supports writers throughout the screenwriting and pre-production process.
+ScriptIt brings important stages of story development and film pre-production into one workflow.
 
-AI assists with suggestions and development, while the writer retains control over the story and creative decisions.
+It is designed to support writers from the initial idea through screenplay development and production preparation.
 
-## Key Features
+## Key Capabilities
 
-- Guided story development.
-- Ten stages of script development.
-- AI-assisted writing and rewriting.
+The platform's direction includes:
+
+- Story idea development.
+- Story structure and character development.
 - Industry-standard screenplay formatting.
-- Shot-list creation.
-- Storyboard development.
+- AI-assisted writing and revision.
+- Shot-list development.
+- Storyboarding.
 - Image uploads for storyboard frames.
-- AI-generated storyboard images.
-- Export to PDF, Fountain, FDX and DOCX.
+- AI-generated storyboard image options.
+- Production preparation.
+- Exporting scripts into PDF, Fountain, FDX and DOCX formats.
 
-## AI Capabilities
+## AI-Assisted Creative Process
 
-ScriptIt's AI is designed to support writers without taking away their creative authority.
+ScriptIt is designed around a simple principle:
 
-It can assist with story ideas, rewrites and structural development.
+**AI suggests. The writer decides.**
 
-## Planned African Language Translation
+AI supports the creative process across the platform's development stages, but the writer retains authority over the story, characters, dialogue and final screenplay.
 
-An upcoming development stage will introduce AI-assisted script translation.
+## African Language Support
 
-Writers will be able to develop a screenplay in English and translate it into a selected language, including Hausa, Yoruba, Igbo and Pidgin.
+A planned translation capability will allow writers to develop scripts in English and translate them into selected production languages.
 
-The goal is to make local-language storytelling more accessible to African creators.
+The intended language direction includes Hausa, Yoruba, Igbo, Nigerian Pidgin and other languages as the capability develops.
+
+This is intended to make screenplay development more accessible for local-language productions.
 
 ## Technology
 
-- Python backend.
-- Next.js frontend.
-- AI-assisted creative workflows.
+The project uses:
+
+- Python backend
+- Next.js frontend
+- AI-assisted workflows
+- Screenplay and document export tools
 
 ## Development Status
 
-The core platform has been built, including its backend and frontend foundations.
+The core platform has been built, and development has progressed into its screenwriting and pre-production tools. Additional stages and planned AI capabilities are still being developed.
 
-Development is progressing through the pre-production tools and remaining workflow stages.
+## Project Links
+
+GitHub repository:
+
+https://github.com/realjeffvictor/ScriptIt

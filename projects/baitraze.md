@@ -29,6 +29,22 @@ It is designed to support:
 - Supporting collaboration between project owners, suppliers and other stakeholders.
 - Managing personal spending alongside project finances.
 
+## Product Screenshots
+
+These screenshots show selected parts of the Baitraze application.
+
+### Project dashboard
+
+![Baitraze dashboard](https://raw.githubusercontent.com/realjeffvictor/jeff-victor-portfolio/main/assets/screenshots/bt6.jpg)
+
+### Project collaboration and access
+
+![Baitraze project access](https://raw.githubusercontent.com/realjeffvictor/jeff-victor-portfolio/main/assets/screenshots/bt5.jpg)
+
+### Creating a project
+
+![Baitraze project creation](https://raw.githubusercontent.com/realjeffvictor/jeff-victor-portfolio/main/assets/screenshots/bt3.jpg)
+
 ## Planned AI Capabilities
 
 AI is part of the planned expansion of Baitraze.

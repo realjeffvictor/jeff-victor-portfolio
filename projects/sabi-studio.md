@@ -1,65 +1,81 @@
 
 # Sabi Studio
 
-**Working Title:** Sabi Studio  
-**Category:** Creative Technology / AI Video Production  
-**Status:** In Development
+**AI Video Creation for African Storytellers**
 
-## Overview
+Sabi Studio is an AI-powered video creation platform concept designed to help storytellers turn ideas, scripts, images and voice recordings into visual stories.
 
-Sabi Studio is an AI-powered video creation platform designed to help African storytellers turn ideas, scripts, images and voice recordings into cinematic videos.
+The project explores how AI video technology can support African storytelling, including local languages, accents and creative styles.
 
-The platform aims to make advanced video creation more accessible while giving African languages, accents and storytelling styles greater representation.
+*Sabi Studio is a working title.*
 
-## The Problem
+## The Vision
 
-Many creators face technical and financial barriers when turning stories into finished videos.
+Many storytellers have ideas they want to bring to life but may not have access to the equipment, production resources or teams needed to create their stories.
 
-Existing AI voice and video tools may also struggle to represent African languages, accents and natural dialogue accurately.
+Sabi Studio explores a more accessible creative workflow using AI.
 
-## The Solution
+## The Proposed Workflow
 
-Sabi Studio brings different creative inputs and AI-powered production capabilities into one workflow.
+The platform is being designed around a creative process that moves through:
 
-Creators can start with text, images or voice recordings and develop their ideas into videos with dialogue, sound effects and music.
+1. Story idea and concept development.
+2. Script creation and refinement.
+3. Character and voice selection.
+4. Visual style selection.
+5. Video generation.
+6. Dialogue, sound effects and music.
+7. Final video output.
 
-## Key Features
+## Creative Capabilities
 
-- Text, image and voice-based creative inputs.
-- AI-assisted video creation.
-- Multiple visual styles.
-- Character-based dialogue.
-- Individual character voice selection.
+The planned platform explores:
+
+- Text, image and voice-note inputs.
+- Cinematic, animated and other visual styles.
+- Character-level voice selection.
+- Distinct voices for different characters.
+- Dialogue generation.
 - Sound effects and background music.
-- African language and accent support.
-- Project creation and management.
+- Video generation from developed stories.
 
-## AI Capabilities
+## African Languages and Storytelling
 
-The platform is being designed to support:
+An important part of the concept is supporting African languages and natural speech patterns.
 
-- Generative video from multiple input types.
-- Anime, animated and cinematic visual styles.
-- Hausa, Igbo, Yoruba and Niger Delta Pidgin speech.
-- Character-specific voices.
-- AI-generated dialogue and voice performances.
-- Cinematic sound effects and music.
+The intended language direction includes:
 
-## Technology
+- Hausa
+- Igbo
+- Yoruba
+- Nigerian Pidgin
+- Other African languages as the platform develops
 
-The platform has a web application foundation with user authentication, a dashboard and project management.
+The goal is to make it easier for storytellers to create content that reflects their languages and cultural experiences.
 
-The AI generation services and production workflow are being developed in phases.
+## Technology Direction
+
+The project involves exploring:
+
+- Web application development.
+- AI models and APIs.
+- Text and voice generation.
+- Image and video generation.
+- Audio processing.
+- Media workflow integration.
+
+## Current Development
+
+The foundation includes a landing page, account registration and login, a user dashboard, and project creation and management.
+
+The next development focus is connecting the creative workflow to AI-powered script, voice and video generation.
 
 ## Development Status
 
-The foundation is in place:
+Sabi Studio is in development. Its advanced generation features and complete production workflow are still being built.
 
-- Landing page.
-- Secure registration and login.
-- User dashboard.
-- Project creation and management.
+## Project Links
 
-The next stage focuses on the video creation workflow, moving from ideas and scripts to voices and final video output.
+GitHub repository:
 
-The advanced generation capabilities are still being developed.
+https://github.com/realjeffvictor/sabi-studio

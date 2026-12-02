@@ -1,63 +1,68 @@
 
 # Baitraze
 
-**Category:** Financial Management Technology  
-**Status:** Evolving Project
+**Financial Accountability and Expense Management Platform**
 
-## Overview
+Baitraze is a financial accountability platform designed to help individuals and project owners organise expenses, track purchases, manage instalment payments and understand where their money goes.
 
-Baitraze is a financial accountability platform designed to help individuals and project owners record, monitor and understand how money is spent.
-
-It began with a focus on project expenditure management and is expanding to include personal spending management and AI-powered financial assistance.
+It began with a practical problem: keeping accurate records of spending on a building project while the project owner was away. The goal is simple — every naira should be accounted for.
 
 ## The Problem
 
-Managing project expenses can become difficult when payments, purchases and records are scattered across different places.
+Managing project finances can become difficult when expenses, purchases, payments and suppliers are handled by different people.
 
-Individuals also need a simple way to understand their spending habits and make better financial decisions.
+Without a reliable record, it becomes harder to track total spending, verify transactions, reconcile payments and understand the financial position of a project.
+
+Personal spending can also become difficult to monitor without a clear picture of everyday expenses.
 
 ## The Solution
 
-Baitraze brings financial records, expense tracking and reporting into one platform.
+Baitraze is being developed to bring project financial records and personal spending management into one platform.
 
-It is designed to support both personal financial management and project-based expenditure tracking.
+It is designed to support:
 
-## Key Features
+- Recording project expenses and purchases.
+- Tracking instalment payments.
+- Calculating total project spending.
+- Organising financial records.
+- Generating project reports and summaries.
+- Supporting collaboration between project owners, suppliers and other stakeholders.
+- Managing personal spending alongside project finances.
 
-- Project creation and management.
-- Expense and payment records.
-- Personal spending tracking.
-- Project expenditure summaries.
-- Financial reports.
-- Purchase records.
-- Supplier and stakeholder collaboration.
-- Expense filtering and reconciliation.
-- Financial activity history.
+## Planned AI Capabilities
 
-## AI Capabilities
+AI is part of the planned expansion of Baitraze.
 
-Baitraze is being expanded with an AI assistant that can:
+The proposed AI assistant will help users:
 
-- Analyse spending patterns.
-- Provide insights into spending habits.
-- Recommend practical ways to improve saving habits.
-- Suggest relevant educational materials based on a user's financial needs.
-- Generate summaries of projects when requested.
-- Help users understand project expenditure records.
+- Understand their spending habits.
+- Identify areas where they may be able to manage spending better.
+- Receive educational reading and learning recommendations based on their financial goals.
+- Generate project summaries when requested.
+- Understand project spending information more easily.
+
+These AI capabilities are part of the product roadmap and should not be confused with features already deployed.
 
 ## Technology
 
-The current development stack includes:
+The project has involved:
 
 - Python
 - FastAPI
+- JavaScript
+- HTML
+- CSS
 - SQLite during development
-- HTML, CSS and JavaScript-based frontend technologies
+- Netlify
+- Render
 
 ## Development Status
 
-The application has a working backend foundation and frontend development history.
+Baitraze has a deployed web application and is being expanded.
 
-The next development direction includes personal spending management and AI-powered financial assistance.
+The current direction includes improving financial workflows and adding personal spending management, with AI-assisted insights planned for a future stage.
 
-Some AI capabilities are planned and should not be represented as fully operational until implemented and tested.
+## Project Links
+
+- Live application: https://baitraze.netlify.app/
+- GitHub repository: https://github.com/realjeffvictor/baitraze

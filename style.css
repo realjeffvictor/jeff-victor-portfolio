@@ -1,12 +1,7 @@
 
-/* ==============================
-   DESIGN SYSTEM
-============================== */
-
 :root {
     --background: #111315;
     --surface: #1b1e20;
-    --surface-light: #222629;
     --text: #f3f2ed;
     --muted: #999e9a;
     --accent: #c7f36a;
@@ -56,9 +51,7 @@ a:focus-visible {
     padding: 110px 0;
 }
 
-/* ==============================
-   HEADER AND NAVIGATION
-============================== */
+/* HEADER */
 
 .site-header {
     position: sticky;
@@ -93,7 +86,7 @@ a:focus-visible {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 35px;
+    gap: 30px;
     list-style: none;
 }
 
@@ -151,9 +144,7 @@ a:focus-visible {
     transform: translateY(-8px) rotate(-45deg);
 }
 
-/* ==============================
-   HERO
-============================== */
+/* HERO */
 
 .hero {
     min-height: 690px;
@@ -189,7 +180,6 @@ a:focus-visible {
     font-size: clamp(48px, 7.5vw, 88px);
     line-height: 1.08;
     letter-spacing: -5px;
-    font-weight: 700;
 }
 
 .hero-description {
@@ -252,9 +242,7 @@ a:focus-visible {
     letter-spacing: 1.5px;
 }
 
-/* ==============================
-   SECTION HEADINGS
-============================== */
+/* SECTION HEADINGS */
 
 .section-heading {
     margin-bottom: 55px;
@@ -266,9 +254,7 @@ a:focus-visible {
     letter-spacing: -2.5px;
 }
 
-/* ==============================
-   ABOUT
-============================== */
+/* ABOUT */
 
 .about {
     background: var(--surface);
@@ -321,9 +307,68 @@ a:focus-visible {
     font-size: 12px;
 }
 
-/* ==============================
-   PROJECTS
-============================== */
+/* SKILLS */
+
+.skills {
+    background: var(--background);
+}
+
+.skills .section-description {
+    max-width: 480px;
+    margin-top: 18px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    padding: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.skill-card:hover {
+    border-color: rgba(199, 243, 106, 0.4);
+    transform: translateY(-4px);
+}
+
+.skill-number {
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.skill-card h3 {
+    margin: 22px 0 10px;
+    font-size: 22px;
+}
+
+.skill-card > p {
+    color: var(--muted);
+    font-size: 13px;
+    max-width: 390px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.skill-tags span {
+    padding: 7px 11px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* PROJECTS */
 
 .projects-heading {
     display: flex;
@@ -431,9 +476,7 @@ a:focus-visible {
     margin-left: 7px;
 }
 
-/* ==============================
-   CONTACT
-============================== */
+/* CONTACT */
 
 .contact {
     background: var(--surface);
@@ -460,9 +503,7 @@ a:focus-visible {
     margin: 25px 0 30px;
 }
 
-/* ==============================
-   FOOTER
-============================== */
+/* FOOTER */
 
 .site-footer {
     padding: 30px 0;
@@ -486,9 +527,7 @@ a:focus-visible {
     color: var(--accent);
 }
 
-/* ==============================
-   TABLET
-============================== */
+/* TABLET */
 
 @media (max-width: 900px) {
     .section-padding {
@@ -504,9 +543,7 @@ a:focus-visible {
     }
 }
 
-/* ==============================
-   MOBILE NAVIGATION
-============================== */
+/* MOBILE NAVIGATION */
 
 @media (max-width: 700px) {
     .navbar {
@@ -560,9 +597,7 @@ a:focus-visible {
     }
 }
 
-/* ==============================
-   SMALL PHONES
-============================== */
+/* SMALL PHONES */
 
 @media (max-width: 600px) {
     .section-padding {
@@ -605,6 +640,7 @@ a:focus-visible {
         font-size: 20px;
     }
 
+    .skills-grid,
     .project-grid {
         grid-template-columns: 1fr;
     }
